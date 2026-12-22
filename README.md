@@ -8,9 +8,9 @@
 - **learning**: anything that piques my interest
 - **open to**: collaborating on backend and automation projects
 
-### Currently decoding: DataSenki
+### Currently decoding: Coming soon
 
-A file hosting platform. In progress.
+Can't say much about it for now.... yet
 
 ### Stack
 
