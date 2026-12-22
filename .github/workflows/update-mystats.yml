@@ -15,9 +15,10 @@ jobs:
 
       - name: Commit timestamp
         run: |
-          date -u +"%Y-%m-%dT%H:%M:%SZ" > last-updated.txt
+          mkdir -p activity
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > activity/last-updated.txt
           git config user.name "dc0dr"
           git config user.email "ecdaniels826@outlook.com"
-          git add last-updated.txt
+          git add activity/last-updated.txt
           git commit -m "chore: daily update"
           git push
