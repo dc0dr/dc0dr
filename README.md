@@ -47,7 +47,7 @@ aWYgeW91IGNhbiByZWFkIHRoaXMsIHlvdSdyZSBhIGRlY29kZXIgdG9vLg==
 echo "aWYgeW91IGNhbiByZWFkIHRoaXMsIHlvdSdyZSBhIGRlY29kZXIgdG9vLg==" | base64 -d
 ```
 
-> if you can read this, you're a decoder too.
+> ganbatte ne!
 
 </details>
 
